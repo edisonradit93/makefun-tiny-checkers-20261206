@@ -1,8 +1,7 @@
-# Tiny Checkers Engine
+# Bitboard PVS 4K Draughts
 
-[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201)](https://make.fun/competitions/tiny-checkers-01-run-20261201)
-[![repo](https://img.shields.io/badge/github-edisonradit93%2Fmakefun--tiny--checkers--20261206-blue)](https://github.com/edisonradit93/makefun-tiny-checkers-20261206)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/edisonradit93/makefun-tiny-checkers-20261206/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/edisonradit93/makefun-tiny-checkers-20261206/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Deterministic bitboard English Draughts engine in <=4 KB of Python (`main.py`, stdlib-only).
-Uses iterative-deepening PVS/Alpha-Beta, transposition table, killer/history ordering, quiescence captures, and fixed node budgets.
+Deterministic bitboard PVS/Alpha-Beta English Draughts engine in <= 4,096 bytes (`main.py`).
